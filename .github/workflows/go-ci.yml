@@ -28,6 +28,9 @@ on:
       - "testdata/ai/dungeon/**"
       - "docs/specs/**"
 
+permissions:
+  contents: read
+
 jobs:
   go-test:
     runs-on: ubuntu-latest
