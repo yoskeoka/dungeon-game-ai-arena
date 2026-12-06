@@ -1,6 +1,6 @@
 module github.com/yoskeoka/dungeon-game-ai-arena
 
-go 1.26.0
+go 1.27
 
 tool (
 	github.com/mgechev/revive
@@ -9,7 +9,7 @@ tool (
 	honnef.co/go/tools/cmd/staticcheck
 )
 
-require github.com/yoskeoka/ai-arena v0.2.0
+require github.com/yoskeoka/ai-arena v0.3.0
 
 require (
 	cloud.google.com/go v0.121.2 // indirect
@@ -72,5 +72,5 @@ require (
 	google.golang.org/grpc v1.83.2 // indirect
 	google.golang.org/protobuf v1.36.11 // indirect
 	gopkg.in/yaml.v3 v3.0.1 // indirect
-	honnef.co/go/tools v0.7.0 // indirect
+	honnef.co/go/tools v0.8.1 // indirect
 )
